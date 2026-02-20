@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login / Signup</title>
+
+<link rel="stylesheet" href="login.css">
+<link rel="stylesheet" href="../nav/nav.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">DevTrack</div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about/about.html">About</a></li>
+            <li><a href="../analyze/analyze.html">Analyze</a></li>
+            <li><a href="../dashboard/graph.html">Dashboard</a></li>
+            <li><a href="../contact/contact.html">Contact</a></li>
+            <!-- Login / Logout will be inserted by nav.js -->
+        </ul>
+
+        <div class="hamburger" id="hamburger">&#9776;</div>
+    </div>
+</nav>
+
+<!-- ================= AUTH SECTION ================= -->
+<div class="auth-wrapper">
+    <div class="auth-card">
+
+        <div class="toggle">
+            <button id="loginTab" class="active-tab">Login</button>
+            <button id="signupTab">Signup</button>
+        </div>
+
+        <!-- LOGIN FORM -->
+        <form id="loginForm" class="form active">
+            <h2>Login</h2>
+
+            <div class="input-group">
+                <input type="email" id="loginEmail" placeholder="Email" required>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="loginPassword" placeholder="Password" required>
+            </div>
+
+            <button type="submit" class="btn">Login</button>
+        </form>
+
+        <!-- SIGNUP FORM -->
+        <form id="signupForm" class="form">
+            <h2>Create Account</h2>
+
+            <div class="input-group">
+                <input type="text" id="signupUsername" placeholder="Username" required>
+            </div>
+
+            <div class="input-group">
+                <input type="email" id="signupEmail" placeholder="Email" required>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="signupPassword" placeholder="Password" required>
+            </div>
+
+            <div class="input-group">
+                <select id="roleSelect">
+                    <option value="student">Student</option>
+                    <option value="parent">Parent</option>
+                </select>
+            </div>
+
+            <div class="input-group" id="studentEmailGroup" style="display:none;">
+                <input type="email" id="studentEmail" placeholder="Student Email (for Parent)">
+            </div>
+
+            <button type="submit" class="btn">Signup</button>
+        </form>
+
+    </div>
+</div>
+
+<script src="login.js"></script>
+<script src="../nav/nav.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Progress Dashboard</title>
+    <link rel="stylesheet" href="graph.css">
+    <link rel="stylesheet" href="../nav/nav.css">
+    <script>
+        if (!localStorage.getItem("token")) {
+            window.location.href = "/login/login.html";
+        }
+    </script>
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">DevTrack</div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about/about.html">About</a></li>
+            <li><a href="../analyze/analyze.html">Analyze</a></li>
+            <li><a href="graph.html">Dashboard</a></li>
+            <li><a href="../contact/contact.html">Contact</a></li>
+        </ul>
+
+        <div class="hamburger" id="hamburger">
+            &#9776;
+        </div>
+    </div>
+</nav>
+
+
+<div class="dashboard">
+
+    <!-- TOP PROFILE SECTION -->
+    <div class="top-section">
+        <div class="profile">
+            <img src="https://i.pravatar.cc/150?img=3" alt="Profile">
+            <div>
+                <h2 id="userName"></h2>
+                <p>Full Stack Development Track</p>
+                <p>Total Projects: <span id="totalProjects"></span></p>
+                <p>Total Hours Spent: <span id="totalHours"></span> hrs</p>
+            </div>
+        </div>
+
+        <div class="overall-progress">
+            <h3>Overall Completion</h3>
+            <div class="circle">
+                <span id="overallPercent">0%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- COURSE SECTION -->
+    <div class="courses-section">
+        <h2>Course Progress & Time Monitoring</h2>
+        <div id="courseContainer" class="course-container"></div>
+    </div>
+
+    <!-- MONTHLY STUDY TIME -->
+    <div class="graph-section">
+        <h2>Monthly Study Time (Hours)</h2>
+        <div id="monthlyGraph" class="graph"></div>
+    </div>
+
+    <!-- RECENTLY STUDIED TOPICS -->
+    <div class="activity-section">
+        <h2>Recently Studied Topics</h2>
+        <div id="recentTopics" class="recent-topics"></div>
+    </div>
+
+</div>
+
+<script src="graph.js"></script>
+<script src="../nav/nav.js"></script>
+</body>
+</html>

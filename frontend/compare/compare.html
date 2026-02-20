@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compare Skills</title>
+<link rel="stylesheet" href="compare.css">
+<link rel="stylesheet" href="../nav/nav.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">DevTrack</div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about/about.html">About</a></li>
+            <li><a href="../analyze/analyze.html">Analyze</a></li>
+            <li><a href="compare.html">Compare</a></li>
+            <li><a href="../dashboard/graph.html">Dashboard</a></li>
+            <li><a href="../contact/contact.html">Contact</a></li>
+        </ul>
+
+        <div class="hamburger" id="hamburger">&#9776;</div>
+    </div>
+</nav>
+
+<main class="compare-page">
+    <section class="hero">
+        <h1>Student vs Industry Skill Compare</h1>
+        <p>Select two programming languages and compare usage percentage.</p>
+    </section>
+
+    <section class="panel">
+        <div class="panel-header">
+            <h2>Language Compare</h2>
+        </div>
+
+        <div class="controls">
+            <div class="control">
+                <label for="languageOne">Language 1</label>
+                <select id="languageOne">
+                    <option value="" selected disabled>Select first language</option>
+                </select>
+            </div>
+            <div class="control">
+                <label for="languageTwo">Language 2</label>
+                <select id="languageTwo">
+                    <option value="" selected disabled>Select second language</option>
+                </select>
+            </div>
+            <button id="compareBtn" type="button">Compare</button>
+        </div>
+
+        <p id="sourceText" class="source"></p>
+
+        <div id="result" class="result hidden">
+            <p id="summaryText" class="summary"></p>
+            <div class="bars">
+                <div class="bar-card">
+                    <div id="langOneLabel" class="bar-label"></div>
+                    <div class="track"><div id="langOneFill" class="fill student"></div></div>
+                </div>
+                <div class="bar-card">
+                    <div id="langTwoLabel" class="bar-label"></div>
+                    <div class="track"><div id="langTwoFill" class="fill industry"></div></div>
+                </div>
+            </div>
+            <div class="language-info-grid">
+                <div class="info-card">
+                    <h3 id="langOneInfoTitle"></h3>
+                    <p id="langOneInfoText"></p>
+                </div>
+                <div class="info-card">
+                    <h3 id="langTwoInfoTitle"></h3>
+                    <p id="langTwoInfoText"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="compare.js"></script>
+<script src="../nav/nav.js"></script>
+</body>
+</html>

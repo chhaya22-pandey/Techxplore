@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkillGap AI</title>
+<link rel="stylesheet" href="analyze.css">
+<link rel="stylesheet" href="../nav/nav.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+</head>
+<body>
+
+<nav class="navbar">
+<div class="nav-container">
+<div class="logo">DevTrack</div>
+<ul class="nav-links" id="navLinks">
+<li><a href="../index.html">Home</a></li>
+<li><a href="../about/about.html">About</a></li>
+<li><a href="analyze.html">Analyze</a></li>
+<li><a href="../dashboard/graph.html">Dashboard</a></li>
+<li><a href="../contact/contact.html">Contact</a></li>
+<li><a href="../login/login.html">Sign Up</a></li>
+</ul>
+<div class="hamburger" id="hamburger">☰</div>
+</div>
+</nav>
+
+<div class="container">
+<header>
+<h1>SkillGap AI</h1>
+<p>Bridging Education and Future Industry Demands</p>
+</header>
+
+<div class="row">
+
+<!-- LEFT -->
+<div class="col-5">
+<div class="glass-card">
+<h3>Skill Analysis</h3>
+
+<form id="analysisForm">
+
+<div class="form-group">
+<label>Select Course</label>
+<select id="courseSelect">
+<option value="data_science" class="sub">Data Science</option>
+<option value="full_stack" class="sub">Full Stack Web Dev</option>
+<option value="cloud" class="sub">Cloud Computing</option>
+<option value="cyber" class="sub">Cyber Security</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Upload Resume (PDF)</label>
+<input type="file" id="resumeInput" accept=".pdf">
+</div>
+
+<button type="button" id="analyzeBtn">Analyze</button>
+
+</form>
+</div>
+</div>
+
+<!-- RIGHT -->
+<div class="col-7">
+<div class="glass-card">
+
+<h3 style="text-align:center;">Industry Readiness</h3>
+
+<div class="progress-circle" id="progressCircle">
+<div class="progress-inner" id="progressText">0%</div>
+</div>
+
+<h4>Skills Found</h4>
+<div id="skillsFound"></div>
+
+<h4 style="margin-top:20px;">Skill Gap</h4>
+<div id="skillsGap"></div>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+<script src="analyze.js"></script>
+<script src="../nav/nav.js"></script>
+
+</body>
+</html>

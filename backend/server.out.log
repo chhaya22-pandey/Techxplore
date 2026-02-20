@@ -1,0 +1,6 @@
+[dotenv@17.3.1] injecting env (4) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+Server running on 5000
+MongoDB Connected: mongodb+srv://surajkurmar731974_db_user:qY2Gy4XXeLooQnGu@cluster0.kumykvd.mongodb.net/devtrack?retryWrites=true&w=majority&appName=Cluster0
+MongoDB Connected: mongodb+srv://surajkurmar731974_db_user:qY2Gy4XXeLooQnGu@cluster0.kumykvd.mongodb.net/devtrack?retryWrites=true&w=majority&appName=Cluster0
+MongoDB Connected: mongodb+srv://surajkurmar731974_db_user:qY2Gy4XXeLooQnGu@cluster0.kumykvd.mongodb.net/devtrack?retryWrites=true&w=majority&appName=Cluster0
+MongoDB Connected: mongodb+srv://surajkurmar731974_db_user:qY2Gy4XXeLooQnGu@cluster0.kumykvd.mongodb.net/devtrack?retryWrites=true&w=majority&appName=Cluster0
